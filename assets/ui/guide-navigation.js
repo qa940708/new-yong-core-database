@@ -13,8 +13,6 @@ if(festivalLink){
   }
 }
 
-if(festivalLink&&!header.querySelector('a[href="/events/christmas/"]')){const christmasLink=document.createElement('a');christmasLink.href='/events/christmas/';const name=document.createElement('strong');name.textContent='聖誕活動・雪境獻禮';const note=document.createElement('small');note.textContent='175 等副本、聖誕禮盒獎池與工匠合成';christmasLink.append(name,note);festivalLink.before(christmasLink);}
-
 const groups=[...header.querySelectorAll('.yo-nav-group')];
 groups.forEach(group=>group.addEventListener('toggle',()=>{if(group.open)groups.forEach(other=>{if(other!==group)other.open=false;});}));
 const toggle=header.querySelector('.yo-menu-toggle');
